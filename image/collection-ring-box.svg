@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 230">
+  <defs><linearGradient id="box" x2="0" y2="1"><stop stop-color="#fff8ed"/><stop offset="1" stop-color="#d9c2a5"/></linearGradient><linearGradient id="gold" x2="1" y2="1"><stop stop-color="#f1d99f"/><stop offset="1" stop-color="#9b6e2d"/></linearGradient></defs>
+  <ellipse cx="160" cy="203" rx="105" ry="13" fill="#9e805b" opacity=".17"/>
+  <path d="M77 103 160 68l83 35-83 42-83-42Z" fill="#d5b98e" stroke="#a77b3a" stroke-width="2"/>
+  <path d="M77 103v73l83 39v-70l-83-42Z" fill="url(#box)" stroke="#b58a43" stroke-width="2"/>
+  <path d="M243 103v73l-83 39v-70l83-42Z" fill="#ead8c0" stroke="#b58a43" stroke-width="2"/>
+  <path d="M92 103 160 75l68 28-68 35-68-35Z" fill="#f7ebd9" stroke="url(#gold)" stroke-width="2"/>
+  <path d="M103 91 160 63l57 28-57 29-57-29Z" fill="#f3e6d5" stroke="#b58a43" stroke-width="2"/>
+  <path d="M160 91c-15-22-31-2-18 10l18 17 18-17c13-12-3-32-18-10Z" fill="none" stroke="#b58a43" stroke-width="4"/>
+  <path d="M160 118v20" stroke="#b58a43" stroke-width="2"/>
+  <path d="M75 176 160 216l85-40" fill="none" stroke="#f8e6c6" stroke-width="3" opacity=".9"/>
+</svg>
